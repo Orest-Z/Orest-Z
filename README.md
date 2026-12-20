@@ -121,14 +121,14 @@ Seats placed row by row from the official map, with a day/night cycle and 20,000
 
 | | Project | What it does | Stack |
 |:-:|---|---|---|
-| <img src="https://cdn.simpleicons.org/nextdotjs/888888" height="20" alt=""> | [**Vodafone Tourist Pack**](https://github.com/Orest-Z/Vodafone-Project) | Tourist eSIM flow: pack finder, custom plans with live pricing, on-device passport scanning, PayPal checkout, wallet passes | Next.js · TypeScript |
-| <img src="https://cdn.simpleicons.org/springboot/6DB33F" height="20" alt=""> | [**Tourist Pack API**](https://github.com/Orest-Z/vodafone-project-backend) | REST backend: pricing engine, PayPal-verified activation, eSIM provisioning with QR emails, rate limiting | Java 21 · Spring Boot · PostgreSQL |
-| <img src="https://cdn.simpleicons.org/supabase/3ECF8E" height="20" alt=""> | [**PERX**](https://github.com/Orest-Z/perx-foundation) | Employee benefits marketplace with AI concierge, employer admin and secure voucher redemption | TanStack Start · Supabase |
-| <img src="https://cdn.simpleicons.org/vercel/888888" height="20" alt=""> | [**R.S AUTO**](https://rs-auto.vercel.app/) | Dealership platform with live stock, FR/EN localization, WhatsApp leads and an admin dashboard | React · Vite · Supabase |
-| <img src="https://cdn.simpleicons.org/googlemaps/4285F4" height="20" alt=""> | [**Tirana Flow**](https://tirana-pulse-ai.lovable.app) | Smart-city navigation built in 48h: AI route optimization, crowdsourced reports, news scrapers | React · Google Maps API |
-| <img src="https://cdn.simpleicons.org/dotnet/512BD4" height="20" alt=""> | [**Illyrian Vault**](https://github.com/Orest-Z/Illyrian-Vault) | Offline Windows password manager with AES-256-GCM and SQLCipher | C# · WPF · .NET |
-| <img src="https://cdn.simpleicons.org/fastapi/009688" height="20" alt=""> | [**GuardianAI**](https://github.com/ArditCeno/CIT.Hackathone) | Real-time bank fraud detection, built at the FiBank Hackathon as AI/ML and full-stack engineer | FastAPI · React · scikit-learn |
-| <img src="https://cdn.simpleicons.org/firebase/FFCA28" height="20" alt=""> | [**Java Competition Game**](https://github.com/Orest-Z/Java-Competition-Game) | Arcade game with a real-time global leaderboard | Java · Swing · Firebase |
+| <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/vodafone.svg" height="20" alt=""> | [**Vodafone Tourist Pack**](https://github.com/Orest-Z/Vodafone-Project) | Tourist eSIM flow: pack finder, custom plans with live pricing, on-device passport scanning, PayPal checkout, wallet passes | Next.js · TypeScript |
+| <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/vodafone.svg" height="20" alt=""> | [**Tourist Pack API**](https://github.com/Orest-Z/vodafone-project-backend) | REST backend: pricing engine, PayPal-verified activation, eSIM provisioning with QR emails, rate limiting | Java 21 · Spring Boot · PostgreSQL |
+| <img src="assets/perx.png" height="20" alt=""> | [**PERX**](https://github.com/Orest-Z/perx-foundation) | Employee benefits marketplace with AI concierge, employer admin and secure voucher redemption | TanStack Start · Supabase |
+| <img src="assets/rs-Auto.png" height="20" alt=""> | [**R.S AUTO**](https://rs-auto.vercel.app/) | Dealership platform with live stock, FR/EN localization, WhatsApp leads and an admin dashboard | React · Vite · Supabase |
+| <img src="https://orest-assets.pages.dev/projects/tirana-flow/TiranaFlowCover.webp" height="20" alt=""> | [**Tirana Flow**](https://tirana-pulse-ai.lovable.app) | Smart-city navigation built in 48h: AI route optimization, crowdsourced reports, news scrapers | React · Google Maps API |
+| <img src="https://raw.githubusercontent.com/Orest-Z/Illyrian-Vault/refs/heads/main/assets/IllyrianVault.png" height="20" alt=""> | [**Illyrian Vault**](https://github.com/Orest-Z/Illyrian-Vault) | Offline Windows password manager with AES-256-GCM and SQLCipher | C# · WPF · .NET |
+| <img src="https://orest-assets.pages.dev/projects/guardian-ai/GuardianAIProjectCover.webp" height="20" alt=""> | [**GuardianAI**](https://github.com/ArditCeno/CIT.Hackathone) | Real-time bank fraud detection, built at the FiBank Hackathon as AI/ML and full-stack engineer | FastAPI · React · scikit-learn |
+| <img src="https://orest-assets.pages.dev/projects/neon-highway/NeonHighwayCover.webp" height="20" alt=""> | [**Java Competition Game**](https://github.com/Orest-Z/Java-Competition-Game) | Arcade game with a real-time global leaderboard | Java · Swing · Firebase |
 
 ---
 
