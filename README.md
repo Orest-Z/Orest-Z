@@ -34,14 +34,45 @@ I'm graduating in 2027 and open to backend and full-stack roles.
 
 ## Focus Areas
 
-| | |
-|---|---|
-| **Backend & Data** | Java · Spring Boot · FastAPI · PostgreSQL · Supabase · REST API design |
-| **Cloud & DevOps** | Terraform · GitHub Actions · CI/CD · migrations |
-| **Frontend** | TypeScript · React · Next.js · Tailwind |
-| **Systems & Real-time** | WebRTC · Electron · C++ · Rust · C# / .NET |
-
----
+<table>
+<tr>
+<td><b>Backend & Data</b></td>
+<td>
+<img src="https://cdn.simpleicons.org/openjdk/ED8B00" height="16"> Java &nbsp;·&nbsp;
+<img src="https://cdn.simpleicons.org/springboot/6DB33F" height="16"> Spring Boot &nbsp;·&nbsp;
+<img src="https://cdn.simpleicons.org/fastapi/009688" height="16"> FastAPI &nbsp;·&nbsp;
+<img src="https://cdn.simpleicons.org/postgresql/4169E1" height="16"> PostgreSQL &nbsp;·&nbsp;
+<img src="https://cdn.simpleicons.org/supabase/3ECF8E" height="16"> Supabase
+</td>
+</tr>
+<tr>
+<td><b>Cloud & DevOps</b></td>
+<td>
+<img src="https://cdn.simpleicons.org/terraform/844FBA" height="16"> Terraform &nbsp;·&nbsp;
+<img src="https://cdn.simpleicons.org/githubactions/2088FF" height="16"> GitHub Actions &nbsp;·&nbsp;
+CI/CD &nbsp;·&nbsp; Migrations
+</td>
+</tr>
+<tr>
+<td><b>Frontend</b></td>
+<td>
+<img src="https://cdn.simpleicons.org/typescript/3178C6" height="16"> TypeScript &nbsp;·&nbsp;
+<img src="https://cdn.simpleicons.org/react/61DAFB" height="16"> React &nbsp;·&nbsp;
+<img src="https://cdn.simpleicons.org/nextdotjs/888888" height="16"> Next.js &nbsp;·&nbsp;
+<img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" height="16"> Tailwind
+</td>
+</tr>
+<tr>
+<td><b>Systems & Real-time</b></td>
+<td>
+<img src="https://cdn.simpleicons.org/webrtc/888888" height="16"> WebRTC &nbsp;·&nbsp;
+<img src="https://cdn.simpleicons.org/electron/47848F" height="16"> Electron &nbsp;·&nbsp;
+<img src="https://cdn.simpleicons.org/cplusplus/00599C" height="16"> C++ &nbsp;·&nbsp;
+<img src="https://cdn.simpleicons.org/rust/CE6B3C" height="16"> Rust &nbsp;·&nbsp;
+<img src="https://cdn.simpleicons.org/dotnet/512BD4" height="16"> .NET
+</td>
+</tr>
+</table>
 
 ## Featured Projects
 
