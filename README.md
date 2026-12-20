@@ -99,7 +99,7 @@ Architecture rules, live edit tracking and per-PR architecture diffs in CI. Zero
 </td>
 <td width="50%" valign="top">
 
-<a href="https://kuqezi.vercel.app"><img src="assets/arena-view-icon.svg" height="44" align="left" alt="Arena View"></a>
+<a href="https://kuqezi.vercel.app"><img src="assets/airAlbania.png" height="44" align="left" alt="Arena View"></a>
 
 ### [Arena View · Tirana](https://kuqezi.vercel.app)
 
